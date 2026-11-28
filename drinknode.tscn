@@ -1,0 +1,121 @@
+[gd_scene format=3 uid="uid://bn8weexq6di1k"]
+
+[ext_resource type="Script" uid="uid://c5ewbd032tph7" path="res://drinknode.gd" id="1_rq6kn"]
+
+[node name="drinknode" type="Control" unique_id=149322639]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rq6kn")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1421545718]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.88228863, 0.55951095, 0.7473491, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=242474975]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 76.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="Title Label" type="Label" parent="ColorRect/VBoxContainer" unique_id=1850802485]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 60
+text = "DRINKS"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect/VBoxContainer" unique_id=2041514113]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_constants/separation = 25
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ColorRect/VBoxContainer/VBoxContainer" unique_id=10744551]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="drinks1" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer" unique_id=396622708]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Es Teh"
+
+[node name="drinks2" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer" unique_id=827206004]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Milo"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="ColorRect/VBoxContainer/VBoxContainer" unique_id=1370401302]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="drinks3" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer2" unique_id=190498936]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Long Black"
+
+[node name="drinks4" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer2" unique_id=72161298]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Mineral Water"
+
+[node name="Harga Label" type="Label" parent="ColorRect/VBoxContainer/VBoxContainer" unique_id=852017123]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 50
+text = "Harga Total"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="ColorRect/VBoxContainer/VBoxContainer" unique_id=449952660]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Checkout" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer3" unique_id=315528999]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.5568628, 0.24705882, 1)
+theme_override_font_sizes/font_size = 50
+text = "Checkout"
+
+[node name="Reset" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer3" unique_id=1104932906]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.99607843, 0.17254902, 0.3019608, 1)
+theme_override_font_sizes/font_size = 50
+text = "Reset"
+
+[node name="Button" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer3" unique_id=703130601]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Go To Foods"
+
+[node name="Back button" type="Button" parent="ColorRect" unique_id=790727676]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 26.0
+offset_right = 153.0
+offset_bottom = 103.0
+theme_override_font_sizes/font_size = 50
+text = "Back"
+
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer/drinks1" to="." method="_on_drinks_1_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer/drinks2" to="." method="_on_drinks_2_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer2/drinks3" to="." method="_on_drinks_3_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer2/drinks4" to="." method="_on_drinks_4_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer3/Checkout" to="." method="_on_checkout_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer3/Reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/HBoxContainer3/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="ColorRect/Back button" to="." method="_on_back_button_pressed"]

@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://4hen2nhm5m7j"]
+
+[ext_resource type="Script" uid="uid://c77kq8t4ntf3d" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="PackedScene" uid="uid://wagugini0msq" path="res://foodnode.tscn" id="2_fu7sn"]
+[ext_resource type="PackedScene" uid="uid://bn8weexq6di1k" path="res://drinknode.tscn" id="3_jix8l"]
+[ext_resource type="PackedScene" uid="uid://d1gmq8qycwm2k" path="res://control.tscn" id="4_jix8l"]
+
+[node name="MainMenu" type="Node" unique_id=235346602]
+script = ExtResource("1_06t4h")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=551771203]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8627451, 0.8666667, 1, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=143348243]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -433.5
+offset_right = 433.5
+offset_bottom = -25.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title Label" type="Label" parent="ColorRect/VBoxContainer" unique_id=838456002]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(0.1749846, 0.17498463, 0.1749846, 1)
+theme_override_font_sizes/font_size = 55
+text = "Welcome To 5 Mornings at Geffrey's"
+horizontal_alignment = 1
+
+[node name="Text Label" type="Label" parent="ColorRect/VBoxContainer" unique_id=784102884]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 2
+theme_override_colors/font_color = Color(0.972549, 0, 0.49803922, 1)
+theme_override_font_sizes/font_size = 50
+text = "Order Food or Drinks?"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ColorRect/VBoxContainer" unique_id=1625249095]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="Food" type="Button" parent="ColorRect/VBoxContainer/HBoxContainer" unique_id=1099468702]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Foods"
+
+[node name="Drinks" type="Button" parent="ColorRect/VBoxContainer/HBoxContainer" unique_id=789950588]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Drinks"
+
+[node name="Foodnode" parent="." unique_id=623727901 instance=ExtResource("2_fu7sn")]
+
+[node name="drinknode" parent="." unique_id=273816868 instance=ExtResource("3_jix8l")]
+
+[node name="Control" parent="." unique_id=946439996 instance=ExtResource("4_jix8l")]
+
+[connection signal="pressed" from="ColorRect/VBoxContainer/HBoxContainer/Food" to="." method="_on_food_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/HBoxContainer/Drinks" to="." method="_on_drinks_pressed"]

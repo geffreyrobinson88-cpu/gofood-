@@ -1,0 +1,140 @@
+[gd_scene format=3 uid="uid://wagugini0msq"]
+
+[ext_resource type="Script" uid="uid://bol02hxbi7vci" path="res://foodnode.gd" id="1_lbtbc"]
+
+[node name="Foodnode" type="Control" unique_id=1871971701]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lbtbc")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=292207244]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.30402157, 0.23538813, 0.19867077, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=1015879853]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 81.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="Title label" type="Label" parent="ColorRect/VBoxContainer" unique_id=173237062]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 60
+text = "Foods"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect/VBoxContainer" unique_id=1750082663]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_constants/separation = 25
+
+[node name="row1" type="HBoxContainer" parent="ColorRect/VBoxContainer/VBoxContainer" unique_id=2010579742]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="food1" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/row1" unique_id=1624270411]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Nasi Goreng"
+
+[node name="food2" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/row1" unique_id=93962819]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Mie Goreng"
+
+[node name="food3" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/row1" unique_id=1991397799]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Pecel Lele"
+
+[node name="row2" type="HBoxContainer" parent="ColorRect/VBoxContainer/VBoxContainer" unique_id=388197994]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="food4" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/row2" unique_id=1626734152]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Nasi Padang"
+
+[node name="food5" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/row2" unique_id=1098827462]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Soto"
+
+[node name="food6" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/row2" unique_id=1754229871]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Gado-Gado"
+
+[node name="Harga Label" type="Label" parent="ColorRect/VBoxContainer/VBoxContainer" unique_id=2031327079]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 50
+text = "Harga Total"
+
+[node name="row3" type="HBoxContainer" parent="ColorRect/VBoxContainer/VBoxContainer" unique_id=2125304616]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="Checkout" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/row3" unique_id=970783922]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.5294118, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "Checkout"
+
+[node name="Reset" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/row3" unique_id=1799685821]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "Reset"
+
+[node name="Button" type="Button" parent="ColorRect/VBoxContainer/VBoxContainer/row3" unique_id=55139572]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Go To Drinks"
+
+[node name="Back" type="Button" parent="ColorRect" unique_id=1595324793]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 155.0
+offset_bottom = 109.0
+theme_override_font_sizes/font_size = 50
+text = "Back"
+
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/row1/food1" to="." method="_on_food_1_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/row1/food2" to="." method="_on_food_2_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/row1/food3" to="." method="_on_food_3_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/row2/food4" to="." method="_on_food_4_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/row2/food5" to="." method="_on_food_5_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/row2/food6" to="." method="_on_food_6_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/row3/Checkout" to="." method="_on_checkout_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/row3/Reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/VBoxContainer/row3/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="ColorRect/Back" to="." method="_on_back_pressed"]
